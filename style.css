@@ -1,0 +1,43 @@
+
+body, .navbar, .project-card, .contact-section {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+
+body.light-theme {
+    --bg-dark: #f8fafc;
+    --card-dark: #ffffff;
+    --accent-blue: #0284c7;
+    --text-main: #0f172a;
+    --text-muted: #475569;
+}
+body.light-theme .navbar {
+    background-color: rgba(248, 250, 252, 0.9);
+}
+body.light-theme .project-card {
+    border: 1px solid #e2e8f0;
+}
+body.light-theme .tech-tag {
+    background: #e2e8f0;
+    color: var(--accent-blue);
+}
+body.light-theme .btn {
+    color: #ffffff;
+}
+
+
+.toggle-btn {
+    background: none;
+    border: none;
+    font-size: 1.25rem;
+    cursor: pointer;
+    padding: 0.25rem;
+    border-radius: 50%;
+    transition: transform 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.toggle-btn:hover {
+    transform: scale(1.15);
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uran Jakupi Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">UJ</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About & Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button id="theme-toggle" class="toggle-btn" aria-label="Toggle theme">☀️</button></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Uran Jakupi</span></h1>
+            <p>Electrical Engineer specializing in embedded systems, circuit design, and automation software.</p>
+            <a href="#projects" class="btn">View My Systems</a>
+        </div>
+    </header>
+
+    <!-- About & Skills Summary Section -->
+    <section id="about" class="portfolio-section" style="background-color: rgba(30, 41, 59, 0.3); padding-top: 4rem; padding-bottom: 4rem;">
+        <h2 style="margin-bottom: 1.5rem;">About & Core Technical Skills</h2>
+        <p style="max-width: 800px; margin: 0 auto 2.5rem auto; text-align: center; color: var(--text-muted);">
+            Master of Engineering student at the College of Staten Island. Experienced in programming hardware platforms, setting up cloud data bridges, and circuit validation.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; max-width: 900px; margin: 0 auto;">
+            <span class="tech-tag">C/C++</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">MATLAB</span>
+            <span class="tech-tag">Circuit Design</span>
+            <span class="tech-tag">PCB Design</span>
+            <span class="tech-tag">KiCAD</span>
+            <span class="tech-tag">Siemens Xpedition</span>
+            <span class="tech-tag">Arduino / Microcontrollers</span>
+            <span class="tech-tag">JSON & Cloud Logging</span>
+        </div>
+    </section>
+
+    <!-- Projects Grid Section -->
+    <section id="projects" class="portfolio-section">
+        <h2>Featured Engineering Projects</h2>
+        <div class="projects-grid">
+            
+            <!-- Project 1: Food Spoilage Detector -->
+            <div class="project-card">
+                <h3>Food Spoilage Detection System</h3>
+                <p>An integrated hardware-software platform designed under PE supervision. Features an Arduino sensing array that broadcasts ambient data over a custom Python data bridge via JSON strings to Google Apps Script for automated cloud visualization.</p>
+                <div style="margin-top: 1rem;">
+                    <span class="tech-tag">Arduino</span> 
+                    <span class="tech-tag">Python</span> 
+                    <span class="tech-tag">JSON</span>
+                    <span class="tech-tag">Google Apps Script</span>
+                </div>
+            </div>
+
+            <!-- Project 2: Gesture-Controlled Fan -->
+            <div class="project-card">
+                <h3>Gesture-Controlled Fan System</h3>
+                <p>A touch-free environmental control application. Utilizes a computer vision framework processing dynamic camera video feeds to track user gestures, shifting state signals down to a microcontroller interface circuit to toggle active fan motor states.</p>
+                <div style="margin-top: 1rem;">
+                    <span class="tech-tag">Computer Vision</span> 
+                    <span class="tech-tag">Microcontrollers</span> 
+                    <span class="tech-tag">Interface Circuits</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Footer -->
+    <footer id="contact" class="contact-section">
+        <h2>Let's Connect</h2>
+        <p>Staten Island, NY | Open to embedded systems engineering and hardware design roles.</p>
+        <div style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem; align-items: center;">
+            <a href="mailto:uran.jakupi123@gmail.com" class="email-link">uran.jakupi123@gmail.com</a>
+            <span style="color: var(--text-muted); font-size: 1.1rem;">(347) 620-8801</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
